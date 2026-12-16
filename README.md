@@ -17,7 +17,7 @@ CS undergraduate interested in Artificial Intelligence, Computer Vision, and Mac
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/project-languages-dark.svg">
-  <img src="./assets/project-languages-light.svg" alt="Previously recorded GitHub Linguist language proportions for Layer and Blog" width="620">
+  <img src="./assets/project-languages-light.svg" alt="Previously recorded GitHub Linguist language proportions for Layer and Blog" width="420">
 </picture>
 
 <sub>GitHub Linguist snapshot · percentages may change with new commits.</sub>
