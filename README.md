@@ -2,7 +2,7 @@
 
 CS undergraduate interested in Artificial Intelligence, Computer Vision, and Machine Learning.
 
-[Personal website ↗](https://www.youngkx.cn/)
+[My Blog Website ↗](https://www.youngkx.cn/)
 
 ---
 
@@ -19,5 +19,3 @@ CS undergraduate interested in Artificial Intelligence, Computer Vision, and Mac
   <source media="(prefers-color-scheme: dark)" srcset="./assets/project-languages-dark.svg">
   <img src="./assets/project-languages-light.svg" alt="Previously recorded GitHub Linguist language proportions for Layer and Blog" width="420">
 </picture>
-
-<sub>GitHub Linguist snapshot · percentages may change with new commits.</sub>
