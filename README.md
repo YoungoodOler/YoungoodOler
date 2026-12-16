@@ -1,14 +1,11 @@
-# Youngkx
+<img src="./assets/type-study.svg" alt="Youngkx — Computer Science / AI" width="100%">
 
 CS undergraduate interested in Artificial Intelligence, Computer Vision, and Machine Learning.
 
 [youngkx.cn](https://www.youngkx.cn/)
 
-### Projects
+<br>
 
-<a href="https://github.com/YoungoodOler/Layer"><img src="./assets/layer-preview.svg" width="49%" alt="Layer — Windows sidebar"></a>
-<a href="https://github.com/YoungoodOler/Youngkx.github.oi"><img src="./assets/blog-preview.svg" width="49%" alt="Blog — algorithms and programming"></a>
+<img src="./assets/work-study.svg" alt="Selected work: Layer and Blog" width="100%">
 
-**[Layer](https://github.com/YoungoodOler/Layer)** — A Windows sidebar for notes, clipboard history, system monitoring, and commands.
-
-**[Blog](https://github.com/YoungoodOler/Youngkx.github.oi)** — Source code for my personal blog on algorithms and programming.
+**[Layer ↗](https://github.com/YoungoodOler/Layer)** · **[Blog ↗](https://github.com/YoungoodOler/Youngkx.github.oi)**
