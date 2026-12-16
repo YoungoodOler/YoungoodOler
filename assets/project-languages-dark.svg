@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 218" width="620" height="218" role="img" aria-labelledby="title desc">
+<title id="title">Repository language breakdown</title>
+<desc id="desc">Layer: Rust 71.8%, TypeScript 20.4%, CSS 6.2%, PowerShell 1.4%, HTML 0.2%. Blog: TypeScript 45.4%, HTML 36.9%, CSS 8.9%, JavaScript 8.4%, Python 0.4%. Shares are by code bytes.</desc>
+<g font-family="system-ui, sans-serif">
+<text x="2" y="25" font-size="20" font-weight="700" fill="#f2f2f2">Layer</text>
+<clipPath id="bar0"><rect x="2" y="37" width="616" height="9" rx="3"/></clipPath><g clip-path="url(#bar0)">
+<rect x="2.00000" y="37" width="442.38866" height="9" fill="#e8e8e8"><title>Rust 71.8%</title></rect>
+<rect x="444.38865" y="37" width="125.63344" height="9" fill="#ababab"><title>TypeScript 20.4%</title></rect>
+<rect x="570.02207" y="37" width="38.19707" height="9" fill="#787878"><title>CSS 6.2%</title></rect>
+<rect x="608.21914" y="37" width="8.56912" height="9" fill="#575757"><title>PowerShell 1.4%</title></rect>
+<rect x="616.78825" y="37" width="1.21176" height="9" fill="#3d3d3d"><title>HTML 0.2%</title></rect>
+</g>
+<rect x="2" y="58" width="10" height="10" rx="2" fill="#e8e8e8" stroke="#b1b1b1" stroke-width=".5"/>
+<text x="19" y="68" font-size="18" fill="#f2f2f2">Rust 71.8%</text>
+<rect x="202" y="58" width="10" height="10" rx="2" fill="#ababab" stroke="#b1b1b1" stroke-width=".5"/>
+<text x="219" y="68" font-size="18" fill="#f2f2f2">TypeScript 20.4%</text>
+<rect x="402" y="58" width="10" height="10" rx="2" fill="#787878" stroke="#b1b1b1" stroke-width=".5"/>
+<text x="419" y="68" font-size="18" fill="#f2f2f2">CSS 6.2%</text>
+<rect x="2" y="79" width="10" height="10" rx="2" fill="#575757" stroke="#b1b1b1" stroke-width=".5"/>
+<text x="19" y="89" font-size="18" fill="#f2f2f2">PowerShell 1.4%</text>
+<rect x="202" y="79" width="10" height="10" rx="2" fill="#3d3d3d" stroke="#b1b1b1" stroke-width=".5"/>
+<text x="219" y="89" font-size="18" fill="#f2f2f2">HTML 0.2%</text>
+<text x="2" y="117" font-size="20" font-weight="700" fill="#f2f2f2">Blog</text>
+<clipPath id="bar1"><rect x="2" y="129" width="616" height="9" rx="3"/></clipPath><g clip-path="url(#bar1)">
+<rect x="2.00000" y="129" width="279.56403" height="9" fill="#e8e8e8"><title>TypeScript 45.4%</title></rect>
+<rect x="281.56402" y="129" width="227.18070" height="9" fill="#ababab"><title>HTML 36.9%</title></rect>
+<rect x="508.74471" y="129" width="54.94086" height="9" fill="#787878"><title>CSS 8.9%</title></rect>
+<rect x="563.68556" y="129" width="51.99263" height="9" fill="#575757"><title>JavaScript 8.4%</title></rect>
+<rect x="615.67818" y="129" width="2.32183" height="9" fill="#3d3d3d"><title>Python 0.4%</title></rect>
+</g>
+<rect x="2" y="150" width="10" height="10" rx="2" fill="#e8e8e8" stroke="#b1b1b1" stroke-width=".5"/>
+<text x="19" y="160" font-size="18" fill="#f2f2f2">TypeScript 45.4%</text>
+<rect x="202" y="150" width="10" height="10" rx="2" fill="#ababab" stroke="#b1b1b1" stroke-width=".5"/>
+<text x="219" y="160" font-size="18" fill="#f2f2f2">HTML 36.9%</text>
+<rect x="402" y="150" width="10" height="10" rx="2" fill="#787878" stroke="#b1b1b1" stroke-width=".5"/>
+<text x="419" y="160" font-size="18" fill="#f2f2f2">CSS 8.9%</text>
+<rect x="2" y="171" width="10" height="10" rx="2" fill="#575757" stroke="#b1b1b1" stroke-width=".5"/>
+<text x="19" y="181" font-size="18" fill="#f2f2f2">JavaScript 8.4%</text>
+<rect x="202" y="171" width="10" height="10" rx="2" fill="#3d3d3d" stroke="#b1b1b1" stroke-width=".5"/>
+<text x="219" y="181" font-size="18" fill="#f2f2f2">Python 0.4%</text>
+<text x="2" y="213" font-size="16" fill="#b1b1b1">Code bytes · GitHub Linguist</text>
+</g>
+</svg>
