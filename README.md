@@ -1,6 +1,7 @@
 # Youngkx
 
-CS undergraduate interested in Artificial Intelligence, Computer Vision, and Machine Learning.
+CS undergraduate interested in Artificial Intelligence, Computer Vision, and Machine Learning.  
+Currently learning C++ and data structures & algorithms.
 
 [My Blog Website ↗](https://www.youngkx.cn/)
 
@@ -9,7 +10,7 @@ CS undergraduate interested in Artificial Intelligence, Computer Vision, and Mac
 ### Projects
 
 | Project | Description |
-| :--- | :--- |
+| :---: | :---: |
 | **[Layer ↗](https://github.com/YoungoodOler/Layer)** | A Windows sidebar for notes, clipboard history, system monitoring, and command execution. |
 | **[Blog ↗](https://github.com/YoungoodOler/Youngkx.github.oi)** | Source code for my personal blog on algorithms and programming. |
 
