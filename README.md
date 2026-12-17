@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/young-dark.svg">
-  <img src="./assets/young-light.svg" width="320" alt="Youngkx.">
+  <img src="./assets/young-light.svg" width="320" alt="Youngkx">
 </picture>
 
 CS undergraduate interested in Artificial Intelligence, Computer Vision, and Machine Learning.
