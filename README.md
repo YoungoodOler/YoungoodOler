@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/young-dark.svg">
-  <img src="./assets/young-light.svg" width="320" alt="Youngkx">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YoungoodOler/YoungoodOler/f565d71ffc1bdf48e28f57c19401de503f3bed0d/assets/young-dark.svg">
+  <img src="https://raw.githubusercontent.com/YoungoodOler/YoungoodOler/f565d71ffc1bdf48e28f57c19401de503f3bed0d/assets/young-light.svg" width="320" alt="Youngkx">
 </picture>
 
 CS undergraduate interested in Artificial Intelligence, Computer Vision, and Machine Learning.
